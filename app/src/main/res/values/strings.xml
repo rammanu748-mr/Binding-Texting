@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Binding Testing</string>
+    <string name="button">Button</string>
+    <string name="clicked_me">Clicked me</string>
+    <string name="fragments">Fragments</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="click_fragments">Click Fragments</string>
+</resources>
